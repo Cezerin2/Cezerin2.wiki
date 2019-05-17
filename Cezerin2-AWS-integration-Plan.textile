@@ -6,3 +6,6 @@
 2. Setup SAM template for deployment
 3. Document Deployment methods
 
+# Stage 2 - Add api-gateway with VPC and congito authentication 
+
+!https://drive.google.com/uc?export=view&id=1NyiMBTkTWne3iU4xOKvQ7fkthYTyCri-!
