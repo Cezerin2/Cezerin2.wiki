@@ -1,5 +1,3 @@
-# Stage 1
-
+# Stage 1 - Deploy all 3 services to S3
 
 !https://drive.google.com/uc?export=view&id=1VUryAkWIAn9TDbHdVLComqkuvbPSjUHL!
-!https://doc-04-b4-docs.googleusercontent.com/docs/securesc/p7ueattklbl9022gomat3un9t3m1uf59/g4ovdoisscu79psftsan38pcc2egfbsl/1558051200000/06259704303049095489/06259704303049095489/1VUryAkWIAn9TDbHdVLComqkuvbPSjUHL?e=view&nonce=q4vbp5j93h9ia&user=06259704303049095489&hash=n94cop2bs7ht83jqr442ndsk05qs55bu!
